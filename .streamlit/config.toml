@@ -5,5 +5,9 @@ gatherUsageStats = false
 maxUploadSize = 10
 
 [theme]
-base = "light"
-primaryColor = "#257de0"
+base = "dark"
+font = "Space Grotesk:https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap"
+primaryColor = "#E50914"
+backgroundColor = "#0b0b12"
+secondaryBackgroundColor = "#1b1b26"
+textColor = "#f2f2f7"

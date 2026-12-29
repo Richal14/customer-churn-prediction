@@ -40,6 +40,7 @@ flowchart TD
 | `src/evaluate.py` | Threshold, metrics, costs and the final test |
 | `src/predict.py` | Checks new data, scores it and explains each result |
 | `app/streamlit_app.py` | Screens only; all logic stays in `src/` |
+| `app/style.py` | Look of the app: animations, risk dial and risk badge |
 
 ## Design decisions
 

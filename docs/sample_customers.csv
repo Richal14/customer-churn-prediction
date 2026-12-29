@@ -1,0 +1,8 @@
+Customer_ID,Days_Inactive,Content_Engagement,Watch_Hours,Tenure_Months,Payment_Failures,Support_Tickets,Auto_Renewal
+Loyal_fan,2,60,30,48,0,0,Yes
+Typical_customer,11,36,18,36,0,1,Yes
+Slipping_away,20,30,12,18,1,1,Yes
+Payment_trouble,10,36,18,24,3,2,No
+Nearly_gone,45,8,3,6,2,4,No
+Only_more_inactive,40,36,18,36,0,1,Yes
+Only_renewal_off,11,36,18,36,0,1,No

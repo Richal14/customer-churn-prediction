@@ -54,6 +54,8 @@ These are associations, not proof of cause.
 
 ## The app
 
+To try the file upload, use [docs/sample_customers.csv](docs/sample_customers.csv), which has seven made-up customers.
+
 ![Scoring a customer file](docs/screenshots/customer_file.png)
 
 - Scores one customer or a whole CSV file, with the riskiest customers first

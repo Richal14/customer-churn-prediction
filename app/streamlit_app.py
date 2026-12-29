@@ -11,9 +11,10 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-# Streamlit starts in app/, so add the project root to find the src package.
+# Add the project root, so both the app and src packages can be found.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from app.style import apply_style, hero, risk_badge, risk_gauge  # noqa: E402
 from src import config  # noqa: E402
 from src.evaluate import best_threshold  # noqa: E402
 from src.predict import ChurnPredictor, InputError, ModelNotReadyError, clean_input  # noqa: E402
@@ -69,12 +70,12 @@ def effects_chart(predictor: ChurnPredictor, customer: pd.DataFrame) -> alt.Char
             y=alt.Y("Input:N", sort=order, title=None, axis=alt.Axis(labelLimit=320)),
             color=alt.Color(
                 "Direction:N",
-                scale=alt.Scale(domain=[RAISES, LOWERS], range=["#ec4647", "#257de0"]),
+                scale=alt.Scale(domain=[RAISES, LOWERS], range=["#eb6263", "#338ced"]),
                 legend=alt.Legend(title=None, orient="top"),
             ),
             tooltip=["Input", "Direction", alt.Tooltip("Effect:Q", format="+.2f")],
         )
-        .properties(height=290)
+        .properties(background="transparent", height=290)
     )
 
 
@@ -108,9 +109,15 @@ def single_customer_tab(predictor: ChurnPredictor, threshold: float) -> None:
     data = pd.DataFrame([st.session_state["submitted_customer"]])
     result = predictor.predict(data, threshold).iloc[0]
     left, right = st.columns(2)
-    left.metric("Churn risk", f"{result['Churn_Risk']:.0%}")
-    right.metric("Suggested action", "Contact" if result["Contact"] == "Yes" else "No contact")
-    st.caption(f"We suggest contact when the risk is {threshold:.1%} or higher.")
+    left.plotly_chart(
+        risk_gauge(result["Churn_Risk"], threshold), width="stretch", config={"displayModeBar": False}
+    )
+    with right:
+        st.metric("Suggested action", "Contact" if result["Contact"] == "Yes" else "No contact")
+        risk_badge(result["Churn_Risk"], threshold)
+        st.caption(
+            f"We suggest contact when the risk is {threshold:.1%} or higher (white line on the dial)."
+        )
     show_warnings(predictor, data)
 
     st.subheader("What drives this result")
@@ -212,8 +219,8 @@ It doesn't use age, gender, region or plan.
 
 def main() -> None:
     st.set_page_config(page_title="Customer churn risk", page_icon=":material/monitoring:")
-    st.title("Customer churn risk")
-    st.write("Estimate which streaming subscribers may cancel, and see why.")
+    apply_style()
+    hero("Customer churn risk", "Estimate which streaming subscribers may cancel, and see why.")
 
     try:
         predictor = load_predictor()
