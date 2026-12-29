@@ -2,6 +2,8 @@
 
 Predicts which streaming subscribers are likely to cancel, explains why, and suggests who to contact first.
 
+**[Try the live app](https://customer-churn-prediction-ikjd.onrender.com)** (it may take about a minute to wake up)
+
 ![Scoring one customer in the app](docs/screenshots/one_customer.png)
 
 > **This project uses synthetic data.** It is inspired by the streaming industry, is not affiliated with Netflix,
@@ -79,7 +81,7 @@ The test customers are kept apart until every choice is fixed. More detail: [doc
 
 ## Run it
 
-Tested with Python 3.14 on Windows.
+Tested with Python 3.14 on Windows. The live app runs on Render.
 
 **Windows PowerShell**
 
