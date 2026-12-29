@@ -1,0 +1,6 @@
+features,roc_auc_mean,roc_auc_std
+Baseline (13 columns),0.7038,0.0102
+Baseline + the 2 repeated columns,0.7043,0.0108
+Without gender,0.7038,0.0101
+Behaviour only (7 columns),0.7049,0.0111
+"Behaviour only, without inactivity",0.6684,0.0079

@@ -1,0 +1,41 @@
+{
+  "roc_auc": 0.7027549808564947,
+  "pr_auc": 0.5545551717259167,
+  "accuracy": 0.646,
+  "precision": 0.4889867841409692,
+  "recall": 0.6453488372093024,
+  "share_flagged": 0.454,
+  "true_negatives": 848,
+  "false_positives": 464,
+  "false_negatives": 244,
+  "true_positives": 444,
+  "cost_per_1000": 476.0,
+  "cost_per_1000_contact_nobody": 688.0,
+  "cost_per_1000_contact_everybody": 656.0,
+  "roc_auc_95_interval": [
+    0.678604890408332,
+    0.7252009381193438
+  ],
+  "customers": 2000,
+  "threshold": 0.3333333333333333,
+  "top_risk": [
+    {
+      "contacted": "Riskiest 10%",
+      "customers": 200,
+      "precision": 0.685,
+      "recall": 0.19912790697674418
+    },
+    {
+      "contacted": "Riskiest 20%",
+      "customers": 400,
+      "precision": 0.6,
+      "recall": 0.3488372093023256
+    },
+    {
+      "contacted": "Riskiest 30%",
+      "customers": 600,
+      "precision": 0.5283333333333333,
+      "recall": 0.46075581395348836
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "model": "LogisticRegression",
+  "features": [
+    "Tenure_Months",
+    "Watch_Hours",
+    "Days_Inactive",
+    "Content_Engagement",
+    "Payment_Failures",
+    "Support_Tickets",
+    "Auto_Renewal"
+  ],
+  "threshold": 0.3333333333333333,
+  "missed_churner_cost": 2.0,
+  "unneeded_contact_cost": 1.0,
+  "cv_roc_auc": 0.7049212090702324,
+  "training_customers": 8000,
+  "scikit_learn_version": "1.10.0",
+  "data": "synthetic",
+  "training_averages": {
+    "Tenure_Months": 36.241875,
+    "Watch_Hours": 17.913103749999998,
+    "Days_Inactive": 11.39125,
+    "Content_Engagement": 35.7605,
+    "Payment_Failures": 0.37,
+    "Support_Tickets": 1.19325
+  },
+  "training_ranges": {
+    "Tenure_Months": [
+      1.0,
+      72.0
+    ],
+    "Watch_Hours": [
+      0.23,
+      90.0
+    ],
+    "Days_Inactive": [
+      0.0,
+      45.0
+    ],
+    "Content_Engagement": [
+      0.0,
+      100.0
+    ],
+    "Payment_Failures": [
+      0.0,
+      3.0
+    ],
+    "Support_Tickets": [
+      0.0,
+      7.0
+    ]
+  },
+  "average_model_inputs": {
+    "Tenure_Months": -9.325873406851316e-18,
+    "Watch_Hours": 1.8829382497642654e-16,
+    "Days_Inactive": 7.327471962526034e-17,
+    "Content_Engagement": -2.842170943040401e-17,
+    "Payment_Failures": 1.3322676295501879e-18,
+    "Support_Tickets": 3.4638958368304884e-17,
+    "Auto_Renewal_Yes": 0.721625
+  }
+}

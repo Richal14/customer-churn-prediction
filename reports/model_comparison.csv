@@ -1,0 +1,4 @@
+model,roc_auc_mean,roc_auc_std,pr_auc_mean,train_roc_auc,best_settings,settings_tried,worst_setting_roc_auc
+Logistic Regression,0.7049,0.0111,0.5644,0.7066,{'alpha': 0.1},4,0.7044
+Random Forest,0.6974,0.0104,0.5482,0.7424,"{'max_features': 'sqrt', 'min_samples_leaf': 50}",6,0.6917
+Gradient Boosting,0.7021,0.0126,0.5603,0.7135,"{'learning_rate': 0.1, 'max_leaf_nodes': 2}",6,0.6913

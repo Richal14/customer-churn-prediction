@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated files (recreate them by running the code)
+data/processed/*
+!data/processed/.gitkeep
+
+# Secrets and editor/OS files
+.env
+.streamlit/secrets.toml
+.vscode/
+.claude/
+Thumbs.db
