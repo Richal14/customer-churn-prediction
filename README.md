@@ -137,7 +137,7 @@ src/          Reusable code: data, eda, features, train, compare, evaluate, pred
 tests/        Automated tests
 ```
 
-**Tools:** Python, pandas, NumPy, SciPy, scikit-learn, SQL (SQLite), Matplotlib, Seaborn, Streamlit, pytest
+**Tools:** Python, pandas, NumPy, SciPy, scikit-learn, SQL (SQLite), Matplotlib, Seaborn, Plotly, Streamlit, pytest
 
 ## Limitations
 
