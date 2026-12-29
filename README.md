@@ -153,4 +153,4 @@ have not been confirmed.
 
 ## Deployment
 
-See [docs/deployment.md](docs/deployment.md) for publishing the app on Streamlit Community Cloud.
+See [docs/deployment.md](docs/deployment.md) for publishing the app on Render or Streamlit Community Cloud.

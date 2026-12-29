@@ -1,15 +1,44 @@
-# Deploy the app on Streamlit Community Cloud
+# Deploy the app
+
+The app can run on Render or on Streamlit Community Cloud. You only need one of them.
+
+## Option 1: Render
+
+Render can deploy from a private GitHub repository and gives the app a public address.
+
+1. Sign in at [dashboard.render.com](https://dashboard.render.com) and connect GitHub.
+2. Select **New**, then **Web Service**, and choose the `customer-churn-prediction` repository.
+3. Fill in:
+
+   | Field | Value |
+   |---|---|
+   | Language | Python |
+   | Branch | `main` |
+   | Build Command | `pip install -r requirements.txt` |
+   | Start Command | `streamlit run app/streamlit_app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true` |
+   | Compute plan | Free |
+   | Environment variable | `PYTHON_VERSION` = `3.14.3` |
+   | Health check path (Advanced) | `/_stcore/health` |
+
+4. Select **Deploy web service** and wait for the build.
+
+The same settings are stored in `render.yaml`.
+
+**Free plan:** the app goes to sleep after 15 minutes without visitors, and the next visit takes about a minute to load.
+See [Render's free plan limits](https://render.com/docs/free).
+
+## Option 2: Streamlit Community Cloud
 
 The app runs straight from a GitHub repository. Steps checked against the
 [official guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) in December 2026.
 
-## Before you start
+### Before you start
 
 - The project is on GitHub.
 - `python -m pytest` passes.
 - `models/churn_model.joblib` and `models/model_metadata.json` are in the repository.
 
-## Steps
+### Steps
 
 1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
 2. Select **Create app**, then **Yup, I have an app**.

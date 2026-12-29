@@ -1,0 +1,14 @@
+# Tells Render (https://render.com) how to build and run the app.
+services:
+  - type: web
+    name: customer-churn-prediction
+    runtime: python
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app/streamlit_app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.14.3
